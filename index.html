@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>一枚银币的八百年：资本主义的诞生、原理和机制</title>
+  <meta name="description" content="十九幕手绘动画加六个能动手的实验，讲资本主义如何诞生、凭什么运转、又靠什么机制一再翻新。讲故事的是一枚银币。">
+  <meta property="og:title" content="一枚银币的八百年">
+  <meta property="og:description" content="十九幕动画，讲资本主义的诞生、原理和机制">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0e3b36">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#manor">跳到第一幕</a>
+  <header class="top">
+    <a class="brand" href="#top" aria-label="回到开头"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.4"/><circle cx="12" cy="12" r="7.6"/><path d="M12 4.4v15.2M4.4 12h15.2"/></svg><span>一枚银币的八百年</span></a>
+    <p class="now" aria-live="off"></p>
+    <div class="tools">
+      <button class="tb chain" type="button" aria-pressed="false" title="放完一幕自动翻到下一幕">连播</button>
+      <button class="tb voice" type="button" aria-pressed="false" title="用浏览器自带的中文语音念台词">旁白</button>
+      <button class="tb sound" type="button" aria-pressed="false" title="现场合成的配乐和音效">声音</button>
+      <button class="tb menu" type="button" aria-expanded="false" aria-controls="toc">目录</button>
+    </div>
+    <nav class="ticks" aria-label="各幕">
+      <a href="#manor" tabindex="-1" title="1 庄园"><i></i></a>
+      <a href="#plague" tabindex="-1" title="2 黑死病"><i></i></a>
+      <a href="#ledger" tabindex="-1" title="3 账本与汇票"><i></i></a>
+      <a href="#ocean" tabindex="-1" title="4 大洋"><i></i></a>
+      <a href="#company" tabindex="-1" title="5 公司"><i></i></a>
+      <a href="#enclosure" tabindex="-1" title="6 圈地"><i></i></a>
+      <a href="#steam" tabindex="-1" title="7 蒸汽"><i></i></a>
+      <a href="#confluence" tabindex="-1" title="8 合流"><i></i></a>
+      <a href="#capital" tabindex="-1" title="9 钱生钱"><i></i></a>
+      <a href="#pins" tabindex="-1" title="10 分工"><i></i></a>
+      <a href="#price" tabindex="-1" title="11 价格"><i></i></a>
+      <a href="#profit" tabindex="-1" title="12 利润"><i></i></a>
+      <a href="#competition" tabindex="-1" title="13 竞争"><i></i></a>
+      <a href="#credit" tabindex="-1" title="14 信用"><i></i></a>
+      <a href="#crisis" tabindex="-1" title="15 危机"><i></i></a>
+      <a href="#concentration" tabindex="-1" title="16 集中"><i></i></a>
+      <a href="#externality" tabindex="-1" title="17 账外"><i></i></a>
+      <a href="#state" tabindex="-1" title="18 国家"><i></i></a>
+      <a href="#reckoning" tabindex="-1" title="19 对账"><i></i></a>
+    </nav>
+  </header>
+
+  <nav class="toc" id="toc" aria-label="目录" hidden>
+    <div class="toc-in">
+      <button class="tb close" type="button">关上</button>
+      <ol>
+        <li><p>第一部　诞生</p><ol>
+          <li><a href="#manor"><b>1</b><span>庄园</span><i>有钱，有买卖，就是还没有资本主义</i></a></li>
+          <li><a href="#plague"><b>2</b><span>黑死病</span><i>人少了一半，人就值钱了</i></a></li>
+          <li><a href="#ledger"><b>3</b><span>账本与汇票</span><i>人不动，钱先到了</i></a></li>
+          <li><a href="#ocean"><b>4</b><span>大洋</span><i>一张网，把世界织到了一起</i></a></li>
+          <li><a href="#company"><b>5</b><span>公司</span><i>风险切成小块，谁都买得起</i></a></li>
+          <li><a href="#enclosure"><b>6</b><span>圈地</span><i>失去土地的人，成了自由的工人</i></a></li>
+          <li><a href="#steam"><b>7</b><span>蒸汽</span><i>机器不用睡觉，人得跟上它的节奏</i></a></li>
+          <li><a href="#confluence"><b>8</b><span>合流</span><i>它没有生日，只有好几条上游</i></a></li>
+        </ol></li>
+        <li><p>第二部　原理</p><ol>
+          <li><a href="#capital"><b>9</b><span>钱生钱</span><i>钱走了一圈回来，必须变胖</i></a></li>
+          <li><a href="#pins"><b>10</b><span>分工</span><i>拆得越细，做得越快</i></a></li>
+          <li><a href="#price"><b>11</b><span>价格</span><i>没有人下命令的指挥系统</i></a></li>
+          <li><a href="#profit"><b>12</b><span>利润</span><i>同一堆钱，三种说法</i></a></li>
+        </ol></li>
+        <li><p>第三部　机制</p><ol>
+          <li><a href="#competition"><b>13</b><span>竞争</span><i>停下来，就掉队</i></a></li>
+          <li><a href="#credit"><b>14</b><span>信用</span><i>把明天的钱，搬到今天用</i></a></li>
+          <li><a href="#crisis"><b>15</b><span>危机</span><i>好日子里，埋着坏日子的种子</i></a></li>
+          <li><a href="#concentration"><b>16</b><span>集中</span><i>公平的规则，也会滚出雪球</i></a></li>
+          <li><a href="#externality"><b>17</b><span>账外</span><i>没写进价格的，总有人付</i></a></li>
+          <li><a href="#state"><b>18</b><span>国家</span><i>市场的对手，也是它的地基</i></a></li>
+        </ol></li>
+        <li><p>终幕　对账</p><ol>
+          <li><a href="#reckoning"><b>19</b><span>对账</span><i>两栏，都要读</i></a></li>
+        </ol></li>
+        <li><p>附录</p><ol>
+          <li><a href="#terms"><b>甲</b><span>术语</span><i>二十个词，每个一句话</i></a></li>
+          <li><a href="#more"><b>乙</b><span>再读点什么</span><i>八本书</i></a></li>
+          <li><a href="#sources"><b>丙</b><span>出处和说明</span><i>数字从哪里来，画面简化了什么</i></a></li>
+        </ol></li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="top">
+      <section class="hero">
+        <canvas aria-hidden="true"></canvas>
+        <div class="hero-in">
+          <h1>一枚银币<br>的八百年</h1>
+          <p class="sub">资本主义如何诞生，<wbr>凭什么运转，<wbr>又靠什么机制一再翻新。</p>
+          <p class="go"><a class="cta" href="#manor">从第一幕看起</a><button class="cta ghost chain-go" type="button">连着放完</button></p>
+          <p class="hint">十九幕动画，六个能动手的实验，全片二十分钟。<br>滚到哪一幕，哪一幕就开演；点画面暂停，左右键换句。</p>
+          <noscript><p class="nojs">动画要开 JavaScript 才能看。不开也没关系，下面的文字都能读。</p></noscript>
+          <p class="nojs" id="lost" hidden>动画的脚本没有加载上。请用浏览器打开 index.html，让它和 css、js 两个文件夹待在一起；或者直接打开 standalone.html。</p>
+        </div>
+      </section>
+
+      <section class="part" id="part-1">
+        <canvas aria-hidden="true"></canvas>
+        <div class="part-in">
+          <h2><span>第一部</span>诞生</h2>
+          <p>1200 年前后，<wbr>大多数英格兰人一辈子摸不到几枚银币。<wbr>往后六百年，<wbr>瘟疫、<wbr>海船、<wbr>账本、<wbr>圈地和蒸汽机，<wbr>一样接一样把他们推进了市场。</p>
+          <ol class="pick">
+            <li><a href="#manor"><b>1</b>庄园</a></li>
+            <li><a href="#plague"><b>2</b>黑死病</a></li>
+            <li><a href="#ledger"><b>3</b>账本与汇票</a></li>
+            <li><a href="#ocean"><b>4</b>大洋</a></li>
+            <li><a href="#company"><b>5</b>公司</a></li>
+            <li><a href="#enclosure"><b>6</b>圈地</a></li>
+            <li><a href="#steam"><b>7</b>蒸汽</a></li>
+            <li><a href="#confluence"><b>8</b>合流</a></li>
+          </ol>
+        </div>
+      </section>
+      <section class="act" id="manor" data-scene="manor" aria-labelledby="h-manor">
+        <header class="head">
+          <span class="num" aria-hidden="true">1</span>
+          <div class="ttl">
+            <h2 id="h-manor" style="--n:2"><span class="sr">第一幕　</span>庄园</h2>
+            <p class="lede">有钱，有买卖，就是还没有资本主义</p>
+          </div>
+          <p class="when">1200—1300 年 <br>英格兰</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>1/10</b><span>收成里归教会的那一份，叫什一税</span></p>
+        <div class="read">
+          <div class="body">
+            <p>想知道一样东西怎么来的，先看看没有它的日子怎么过。十三世纪的英格兰农民，粮食自己种，衣服自己纺。市集一周一次，卖掉几个鸡蛋，换一点盐和铁，这就是大多数人和钱打的全部交道。</p>
+            <p>那时候当然有市场，也有富商。真正的不同在于，最要紧的两样东西，土地和劳动，很少拿到市场上卖。地按身份和习惯来分，活按义务来干。经济史家波兰尼说，那时候的经济还“嵌”在社会里面。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>庄园没有看上去那么死板。近几十年的研究发现，中世纪英格兰的市集、雇工和土地买卖，比从前以为的活跃得多。农奴有多不自由，各地也差得很远。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="plague" data-scene="plague" aria-labelledby="h-plague">
+        <header class="head">
+          <span class="num" aria-hidden="true">2</span>
+          <div class="ttl">
+            <h2 id="h-plague" style="--n:3"><span class="sr">第二幕　</span>黑死病</h2>
+            <p class="lede">人少了一半，人就值钱了</p>
+          </div>
+          <p class="when">1347—1500 年 <br>欧洲</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>40–60%</b><span>黑死病带走的英格兰人口，各家估计不一 <a class="src" href="https://en.wikipedia.org/wiki/Black_Death_in_England">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>黑死病没有发明资本主义，它拧松了一颗螺丝。人手突然稀缺，工钱上涨，领主为了留住人，把劳役折成现钱，把农奴变成佃户。往后一两百年里，英格兰的农奴身份就这样一点点消失了。</p>
+            <p>同样的冲击落在易北河以东，结果正好反过来：那里的领主联手把农民锁回土地，史家叫它“第二次农奴制”。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>1970 年代，史学家布伦纳挑起过一场大争论：决定走向的，是人口多少，还是领主和农民之间谁的力气大？他更看重后者。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="ledger" data-scene="ledger" aria-labelledby="h-ledger">
+        <header class="head">
+          <span class="num" aria-hidden="true">3</span>
+          <div class="ttl">
+            <h2 id="h-ledger" style="--n:5"><span class="sr">第三幕　</span>账本与汇票</h2>
+            <p class="lede">人不动，钱先到了</p>
+          </div>
+          <p class="when">1397—1494 年 <br>佛罗伦萨和布鲁日</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>1494</b><span>帕乔利把复式记账印成书的那一年 <a class="src" href="https://en.wikipedia.org/wiki/Double-entry_bookkeeping">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>一张汇票解决了两个难题：长途运钱太危险，放贷取利又犯教规。借款、汇兑和异地付款叠在一起，利息藏进两地汇率的差价里。银行家靠它把佛罗伦萨、布鲁日和伦敦连成一张网。</p>
+            <p>复式记账做的是另一件事：投进去多少、变成了什么、现在还剩多少，第一次能用一套数字讲清楚。做生意的人可以拿今年和去年比，拿这家和那家比。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>社会学家桑巴特说过，没有复式记账就没有资本主义。不少会计史学者不同意：很多大商号的账记得一塌糊涂，照样赚钱。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="ocean" data-scene="ocean" aria-labelledby="h-ocean">
+        <header class="head">
+          <span class="num" aria-hidden="true">4</span>
+          <div class="ttl">
+            <h2 id="h-ocean" style="--n:2"><span class="sr">第四幕　</span>大洋</h2>
+            <p class="lede">一张网，把世界织到了一起</p>
+          </div>
+          <p class="when">1492—1800 年 <br>三片大洋</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>1,250 万</b><span>被装上船的非洲人；约 180 万人没能活着下船 <a class="src" href="https://www.slavevoyages.org/">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>从十六世纪起，美洲的银、亚洲的货、非洲的人、欧洲的船，被编进同一张网。大量白银流进中国，因为明朝的税越来越多地改收银子；换出去的，是丝绸、瓷器和茶。</p>
+            <p>这张网也是用暴力织成的。奴隶贸易持续了三百多年。种植园里的强制劳动种出了糖、烟草和棉花，再卖到最讲自由的市场上。1833 年英国立法废除奴隶制，国家拿出 <a href="https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833">2,000 万英镑赔偿</a>，拿钱的是奴隶主，被解放的人一分没有。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>殖民和奴隶贸易的利润，是工业革命的燃料，还是锦上添花？从威廉斯 1944 年出版《资本主义与奴隶制》算起，这个问题吵了八十多年。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="company" data-scene="company" aria-labelledby="h-company">
+        <header class="head">
+          <span class="num" aria-hidden="true">5</span>
+          <div class="ttl">
+            <h2 id="h-company" style="--n:2"><span class="sr">第五幕　</span>公司</h2>
+            <p class="lede">风险切成小块，谁都买得起</p>
+          </div>
+          <p class="when">1602—1637 年 <br>阿姆斯特丹和班达</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>18%</b><span>东印度公司近两百年里，平均每年的股息 <a class="src" href="https://en.wikipedia.org/wiki/Dutch_East_India_Company">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>东印度公司做成了几件新鲜事：本钱长期留在公司里，不必跑完一趟就散伙；股份可以转手；赔了，大体只赔投进去的那一份。素不相识的人，从此能合伙做一件几十年才见分晓的大事。</p>
+            <p>它也是一家带着舰队和堡垒的公司，可以宣战、签约、筑城，生意和炮舰从一开始就绑在一起。至于普通公司都能用的有限责任，英国要等到 <a href="https://en.wikipedia.org/wiki/Limited_Liability_Act_1855">1855 年</a>才立法。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>有人把它看作现代公司的祖先；也有人提醒，它更像一台由国家授权的战争机器，拿来当自由市场的样板并不合适。</p></div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>一百枚银币，怎么押？</h3><p>每条船有两成可能沉掉，回得来的，一枚变一枚半。先全押一条，再分到二十条船上看看。</p></div>
+          <div class="lab-box" data-lab="risk"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="enclosure" data-scene="enclosure" aria-labelledby="h-enclosure">
+        <header class="head">
+          <span class="num" aria-hidden="true">6</span>
+          <div class="ttl">
+            <h2 id="h-enclosure" style="--n:2"><span class="sr">第六幕　</span>圈地</h2>
+            <p class="lede">失去土地的人，成了自由的工人</p>
+          </div>
+          <p class="when">1500—1820 年 <br>英格兰乡村</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>680 万</b><span>英亩，1604 到 1914 年议会圈地法案涉及的土地 <a class="src" href="https://webtest.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>圈地前后拖了几百年。早先多是地主自己动手，十八世纪起改由议会一块一块地批。地界清楚了，产量上去了；放牛、拾柴、捡麦穗这些零碎权利，也跟着没了。</p>
+            <p>马克思把这一段叫作“原始积累”：开场之前，先得有一批除了力气什么都没有的人，和一批手里攒着钱的人。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>圈地到底赶走了多少人？有史学家认为，进城的主要是乡下新添的人口；也有人盯着村庄里实实在在的损失。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="steam" data-scene="steam" aria-labelledby="h-steam">
+        <header class="head">
+          <span class="num" aria-hidden="true">7</span>
+          <div class="ttl">
+            <h2 id="h-steam" style="--n:2"><span class="sr">第七幕　</span>蒸汽</h2>
+            <p class="lede">机器不用睡觉，人得跟上它的节奏</p>
+          </div>
+          <p class="when">1765—1833 年 <br>克罗姆福德和曼彻斯特</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>5 万 → 300</b><span>纺 100 磅棉纱要花的工时，手工纺和 1790 年代的机器 <a class="src" href="https://en.wikipedia.org/wiki/Textile_manufacture_during_the_British_Industrial_Revolution">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>工厂最先改变的是时间。从前农活看天，手艺活看自己；进了厂，钟声、罚款和监工，把一天切成整整齐齐的小块。</p>
+            <p>机器自己也会滚雪球。煤矿要抽水，蒸汽机就先用在煤矿；造蒸汽机要铁，炼铁要煤，运煤要铁路。一个环节变快，就逼着下一个环节变快。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>工人的日子变好了还是变坏了？很多研究认为，头几十年工资涨得很慢，城里的疾病和工时却加重了；明显好转，要等到十九世纪中叶以后。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="confluence" data-scene="confluence" aria-labelledby="h-confluence">
+        <header class="head">
+          <span class="num" aria-hidden="true">8</span>
+          <div class="ttl">
+            <h2 id="h-confluence" style="--n:2"><span class="sr">第八幕　</span>合流</h2>
+            <p class="lede">它没有生日，只有好几条上游</p>
+          </div>
+          <p class="when">说不准的一天</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>1776</b><span>《国富论》出版，瓦特的蒸汽机开始干活，同一年 <a class="src" href="https://en.wikipedia.org/wiki/Watt_steam_engine">出处</a></span></p>
+        <div class="read solo">
+          <div class="body">
+            <p>“资本主义”是后来才贴上去的标签。1850 年，法国人路易·布朗用<a href="https://en.wikipedia.org/wiki/Capitalism">这个词</a>来指一种局面：一些人占着资本，别人被挡在外面。马克思写的多半是“资本主义生产方式”。到了二十世纪初，桑巴特和韦伯才把它变成学术用语。</p>
+            <p>问它为什么出现，各家的主角都不一样。韦伯说是新教的工作伦理，波兰尼说是国家动手造出了劳动力市场，彭慕兰说是手边的煤和大洋对岸的土地，诺斯说是产权制度，艾伦说是英国的高工资和便宜煤。把它们摆在一起看，比挑一个当答案更有意思。</p>
+          </div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="part" id="part-2">
+        <canvas aria-hidden="true"></canvas>
+        <div class="part-in">
+          <h2><span>第二部</span>原理</h2>
+          <p>机器搭好了，<wbr>它靠什么转？<wbr>拆开来看，<wbr>里头有四个零件：<wbr>资本、<wbr>分工、<wbr>价格、<wbr>利润。</p>
+          <ol class="pick">
+            <li><a href="#capital"><b>9</b>钱生钱</a></li>
+            <li><a href="#pins"><b>10</b>分工</a></li>
+            <li><a href="#price"><b>11</b>价格</a></li>
+            <li><a href="#profit"><b>12</b>利润</a></li>
+          </ol>
+        </div>
+      </section>
+      <section class="act" id="capital" data-scene="capital" aria-labelledby="h-capital">
+        <header class="head">
+          <span class="num" aria-hidden="true">9</span>
+          <div class="ttl">
+            <h2 id="h-capital" style="--n:3"><span class="sr">第九幕　</span>钱生钱</h2>
+            <p class="lede">钱走了一圈回来，必须变胖</p>
+          </div>
+          <p class="when">任何一个市集</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>117 倍</b><span>每年赚一成、赚的全投回去，五十年后的结果</span></p>
+        <div class="read">
+          <div class="body">
+            <p>马克思用两串字母写下这个区别。W—G—W：拿货换钱，再拿钱换货，图的是用。G—W—G′：拿钱换货，再拿货换更多的钱，图的是多。头一串走完就完了；第二串没有终点，一圈刚转完，下一圈已经开始。</p>
+            <p>资本和财富的差别也在这里。躺在箱子里的金子是财富；投进厂房、船和软件，指望它带着更多的钱回来的，才叫资本。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>签字是自愿的，算不算公平？有人看重的是谁也没有被强迫，有人追问，除了签字还有没有别的活路。两边看的是同一张合同。</p></div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>赚来的钱，花掉还是投回去？</h3><p>拖动两根滑块，看同一个起点五十年后能差多远。</p></div>
+          <div class="lab-box" data-lab="compound"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="pins" data-scene="pins" aria-labelledby="h-pins">
+        <header class="head">
+          <span class="num" aria-hidden="true">10</span>
+          <div class="ttl">
+            <h2 id="h-pins" style="--n:2"><span class="sr">第十幕　</span>分工</h2>
+            <p class="lede">拆得越细，做得越快</p>
+          </div>
+          <p class="when">1776 年 <br>一间扣针作坊</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>240 倍</b><span>十人分工，对比一个人单干每天最多二十根 <a class="src" href="https://www.gutenberg.org/files/3300/3300-h/3300-h.htm">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>分工的好处，要看市场有多大。一个小镇养不起专做针头的人，一片大陆可以。海运、铁路、集装箱，每把市场撑大一圈，活就能再拆细一层。</p>
+            <p>拆细以后，协调成了新难题。工厂里面靠主管下命令，工厂外面靠价格传话。经济学家科斯 1937 年问过：市场既然这么好使，为什么还要有公司？他的回答是，找人、谈价、签合同，本身也要花钱。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>活拆得太碎，人也会被拆碎。斯密担心过，马克思把它叫作“异化”。1914 年福特把日薪加到五美元，一个重要的原因，就是没人愿意在流水线上久待。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="price" data-scene="price" aria-labelledby="h-price">
+        <header class="head">
+          <span class="num" aria-hidden="true">11</span>
+          <div class="ttl">
+            <h2 id="h-price" style="--n:2"><span class="sr">第十一幕　</span>价格</h2>
+            <p class="lede">没有人下命令的指挥系统</p>
+          </div>
+          <p class="when">1975 年 <br>巴西，和你家楼下</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>73.5%</b><span>巴西 1976—77 年度的咖啡收成里，受那场霜冻影响的比例 <a class="src" href="https://en.wikipedia.org/wiki/Coffee_production_in_Brazil">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>经济学家哈耶克 1945 年说，价格最了不起的地方，是省知识。喝咖啡的人不必知道巴西下了霜，种咖啡的人也不必知道伦敦人在想什么；价签一动，大家就知道该往哪边挪一步。</p>
+            <p>它也有听不见的声音。口袋空空的人再渴，也算不进“需求”。一家独大的时候，或者卖的人什么都知道、买的人什么都不知道的时候，价格还会骗人。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>“看不见的手”是斯密最有名的话，可他在整本《国富论》里只写过一次。把它当成一套完整的理论，是后人的事。</p></div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>一杯咖啡，你来定价</h3><p>先随便定个价，看看谁空手回去；再让价格自己找位置，然后来一场霜冻。</p></div>
+          <div class="lab-box" data-lab="price"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="profit" data-scene="profit" aria-labelledby="h-profit">
+        <header class="head">
+          <span class="num" aria-hidden="true">12</span>
+          <div class="ttl">
+            <h2 id="h-profit" style="--n:2"><span class="sr">第十二幕　</span>利润</h2>
+            <p class="lede">同一堆钱，三种说法</p>
+          </div>
+          <p class="when">一件衬衫 <br>三副眼镜</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>6 + 6</b><span>《资本论》里的例子：六小时挣回工钱，六小时替厂主干</span></p>
+        <div class="read solo">
+          <div class="body">
+            <p>这三副眼镜不只是学院里的口味。认为利润来自没付钱的劳动，就会去争工时和工资；认为它是资本的报酬，就会担心投资的人还肯不肯来；认为它是抢先的奖金，就会盯着这笔奖金是不是发得太久，有没有变成垄断。</p>
+            <p>现实里的利润往往混着好几种成分。一家公司今年赚的钱，可能有效率，有运气，有压低的工资，有专利，也有别人挤不进来的地盘。把它们一样样拆开，是经济学里最难的活之一。</p>
+          </div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="part" id="part-3">
+        <canvas aria-hidden="true"></canvas>
+        <div class="part-in">
+          <h2><span>第三部</span>机制</h2>
+          <p>转起来以后，<wbr>它会自己加速、<wbr>过热、<wbr>熄火，<wbr>也会甩出些谁都不想要的东西。<wbr>旁边还一直站着一个人，<wbr>时而踩刹车，<wbr>时而推一把，<wbr>那是国家。</p>
+          <ol class="pick">
+            <li><a href="#competition"><b>13</b>竞争</a></li>
+            <li><a href="#credit"><b>14</b>信用</a></li>
+            <li><a href="#crisis"><b>15</b>危机</a></li>
+            <li><a href="#concentration"><b>16</b>集中</a></li>
+            <li><a href="#externality"><b>17</b>账外</a></li>
+            <li><a href="#state"><b>18</b>国家</a></li>
+          </ol>
+        </div>
+      </section>
+      <section class="act" id="competition" data-scene="competition" aria-labelledby="h-competition">
+        <header class="head">
+          <span class="num" aria-hidden="true">13</span>
+          <div class="ttl">
+            <h2 id="h-competition" style="--n:2"><span class="sr">第十三幕　</span>竞争</h2>
+            <p class="lede">停下来，就掉队</p>
+          </div>
+          <p class="when">1800—1992 年 <br>一条卖灯的街</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>0.43 秒</b><span>1992 年，换 1,000 流明小时的光要干多久的活；1800 年是 5 小时 22 分 <a class="src" href="https://ourworldindata.org/grapher/hours-of-work-per-1000-lumen-hours">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>竞争有两张脸。对买东西的人，它是降价和新花样；对开工厂的人，它是一台停不下来的跑步机。成本降一点，价钱就被追着降一点，省下来的好处很快流走，所以下一轮还得投。</p>
+            <p>它也会走到自己的反面。赢家越来越大，大到能把竞争本身赢没了。标准石油、电话公司、今天的网络平台，都让人问过同一个问题：靠本事长大和靠个头挡路，界线划在哪里？</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>被毁掉的那一头谁来管？新工作总会长出来，可未必长在原来那座城，也未必要原来那双手。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="credit" data-scene="credit" aria-labelledby="h-credit">
+        <header class="head">
+          <span class="num" aria-hidden="true">14</span>
+          <div class="ttl">
+            <h2 id="h-credit" style="--n:2"><span class="sr">第十四幕　</span>信用</h2>
+            <p class="lede">把明天的钱，搬到今天用</p>
+          </div>
+          <p class="when">一家银行的一天</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>97%</b><span>英国流通的广义货币里，银行存款所占的比例（2014 年） <a class="src" href="https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf">出处</a></span></p>
+        <div class="read solo">
+          <div class="body">
+            <p>银行造钱有两种讲法。课本常说，银行把存款转借出去，一圈圈放大。中央银行的人说，顺序多半是倒过来的：先批贷款，账上同时多出一笔存款，再由资本要求、利率和准备金从后面管住它。两种讲法都同意，流通的钱大部分是借出来的。</p>
+            <p>信用让没有本钱的人也能开工。代价是脆弱：银行借进来的随时要还，贷出去的几十年才回来。平时没事，大家同一天来取，再稳的银行也撑不住。存款保险和央行“最后贷款人”，就是为那一天准备的。</p>
+          </div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>开一家银行</h3><p>先看 100 块能变成多少存款，再放一个谣言出去。</p></div>
+          <div class="lab-box" data-lab="bank"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="crisis" data-scene="crisis" aria-labelledby="h-crisis">
+        <header class="head">
+          <span class="num" aria-hidden="true">15</span>
+          <div class="ttl">
+            <h2 id="h-crisis" style="--n:2"><span class="sr">第十五幕　</span>危机</h2>
+            <p class="lede">好日子里，埋着坏日子的种子</p>
+          </div>
+          <p class="when">1929 年 <br>2008 年，下一次</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>−89%</b><span>道琼斯指数从 1929 年 9 月到 1932 年 7 月的跌幅 <a class="src" href="https://www.federalreservehistory.org/essays/stock-market-crash-of-1929">出处</a></span></p>
+        <div class="read solo">
+          <div class="body">
+            <p>经济学家明斯基把借钱的人分成三种：本息都还得起的，只还得起利息的，什么都还不起、全指望资产涨价的。好年景越长，第三种人越多。安稳本身，会养出不安稳。</p>
+            <p>病因是什么，各派开的药不一样。凯恩斯派说，大家都不花钱了，得由政府托底；货币派说，是央行没管好钱；奥地利学派说，前面的信用太松，烂掉的就该让它清掉；马克思派说，东西越造越多，工钱压得越低，终究会卖不出去。</p>
+          </div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>借多少，才算胆子大？</h3><p>用 10 万本钱去买房。倍数拉高一点，再让房价打个喷嚏。</p></div>
+          <div class="lab-box" data-lab="leverage"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="concentration" data-scene="concentration" aria-labelledby="h-concentration">
+        <header class="head">
+          <span class="num" aria-hidden="true">16</span>
+          <div class="ttl">
+            <h2 id="h-concentration" style="--n:2"><span class="sr">第十六幕　</span>集中</h2>
+            <p class="lede">公平的规则，也会滚出雪球</p>
+          </div>
+          <p class="when">一百个人 <br>一枚公平的硬币</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>75% 对 2%</b><span>最富的一成人和最穷的一半人，各占全球财富的份额 <a class="src" href="https://wir2026.wid.world/insight/executive-summary/">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>这个扔硬币的实验叫<a href="https://en.wikipedia.org/wiki/Yard-sale_model">“庭院拍卖模型”</a>。它只证明一件小事：只要按家当下注，就算人人本事一样、硬币绝对公平，钱也会越聚越拢。它没说现实里的富人全靠运气。现实里还有才能、继承、垄断、教育和政策，有的推着雪球滚，有的拦着它。</p>
+            <p>经济学家皮凯蒂讲过另一个版本：资本的回报长年高过经济的增长，旧财富就会跑赢新收入。二十世纪的战争、通胀和高税率，曾经把这个趋势打断了几十年。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>多大的差距算太大？有人看重起点公不公平，有人看重终点差多远，也有人说，只要底下的人日子在变好，差距就排不上头等大事。</p></div>
+        </div>
+        <div class="lab">
+          <div class="lab-head"><h3>一百个人扔硬币</h3><p>先不抽税，让它跑上几百轮；再把税率拉到 1%，看看曲线怎么拐弯。</p></div>
+          <div class="lab-box" data-lab="coins"></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="externality" data-scene="externality" aria-labelledby="h-externality">
+        <header class="head">
+          <span class="num" aria-hidden="true">17</span>
+          <div class="ttl">
+            <h2 id="h-externality" style="--n:2"><span class="sr">第十七幕　</span>账外</h2>
+            <p class="lede">没写进价格的，总有人付</p>
+          </div>
+          <p class="when">1750—2025 年 <br>一根烟囱</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>280 → 427</b><span>大气里的二氧化碳，百万分之几；工业革命前和 2025 年 <a class="src" href="https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>1920 年，经济学家庇古提出，谁弄脏了空气，谁就该付一笔和损害差不多的税。后来科斯补充说，只要权利划得清、谈判不费事，当事人自己也能谈拢。气候偏偏是最难谈的一种：排放的人和受害的人，隔着大洋，也隔着几代人。</p>
+            <p>还有一类东西，难处在于该不该有价格。哲学家桑德尔举过很多例子：花钱插队，花钱请孩子读书，花钱买一个肾。钱一进门，事情本身就变了。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>碳税、配额、禁令、补贴，哪一样最管用？效率和公平常常打架：同样一笔碳税，落在富人和穷人身上，分量很不一样。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="act" id="state" data-scene="state" aria-labelledby="h-state">
+        <header class="head">
+          <span class="num" aria-hidden="true">18</span>
+          <div class="ttl">
+            <h2 id="h-state" style="--n:2"><span class="sr">第十八幕　</span>国家</h2>
+            <p class="lede">市场的对手，也是它的地基</p>
+          </div>
+          <p class="when">1847—1980 年 <br>一张球场</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>14% 到 44%</b><span>税收（含社保）占经济的比重，墨西哥和法国 <a class="src" href="https://en.wikipedia.org/wiki/List_of_countries_by_tax_revenue">出处</a></span></p>
+        <div class="read">
+          <div class="body">
+            <p>人们常把国家和市场说成跷跷板的两头。历史上，它们更像一起长大的。没有国家统一度量衡、执行合同、守住产权，市场走不远；没有市场交上来的税，国家也养不起这些。</p>
+            <p>争的是分寸。管得太少，会有童工、垄断和挤兑；管得太多，价格传不了话，人也没了劲头。二十世纪，苏联式的计划经济试过把市场几乎整个拿掉，后来大多改了方向。留到今天的，是各式各样的混合。</p>
+          </div>
+          <div class="fight"><h3>还在争的</h3><p>国家该管到哪里？这条线每隔几十年就挪一次，每挪一次，都是一场政治。</p></div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+      <section class="part" id="part-4">
+        <canvas aria-hidden="true"></canvas>
+        <div class="part-in">
+          <h2><span>终幕</span>对账</h2>
+          <p>八百年走完了。<wbr>把账本翻到最后一页，<wbr>两栏一起念。</p>
+          <ol class="pick">
+            <li><a href="#reckoning"><b>19</b>对账</a></li>
+          </ol>
+        </div>
+      </section>
+      <section class="act" id="reckoning" data-scene="reckoning" aria-labelledby="h-reckoning">
+        <header class="head">
+          <span class="num" aria-hidden="true">19</span>
+          <div class="ttl">
+            <h2 id="h-reckoning" style="--n:2"><span class="sr">第十九幕　</span>对账</h2>
+            <p class="lede">两栏，都要读</p>
+          </div>
+          <p class="when">1200 年到今天 <br>一本总账</p>
+        </header>
+        <div class="film">
+          <div class="stage"></div>
+          <div class="cap"></div>
+          <div class="ctl"></div>
+        </div>
+        <p class="fig"><b>28.5 → 73</b><span>岁，全世界的平均预期寿命，1800 年和 2023 年 <a class="src" href="https://ourworldindata.org/grapher/life-expectancy">出处</a></span></p>
+        <div class="read solo">
+          <div class="body">
+            <p>只读左边，会觉得一切都值得；只读右边，会觉得一切都该推倒。两栏出自同一本账，中间隔着的是：好处归了谁，代价由谁付。</p>
+            <p>功劳和罪过，也不能全记在它一个人头上。疫苗来自科学，八小时工作制来自工会，奴役和掠夺比它古老得多。它给这些力量都装上了引擎，好的坏的，都跑得更快、更远。</p>
+            <p>如果只记住一件事，就记这个：市场、公司、钱，都是人定下来的规矩。定过，就能再定。</p>
+          </div>
+        </div>
+        <details class="script"><summary>这一幕的台词</summary><ol></ol></details>
+      </section>
+
+      <section class="back" id="terms">
+        <h2>术语</h2>
+        <dl>
+          <div><dt><a href="#capital">资本</a></dt><dd>投出去、指望带着更多的钱回来的钱，以及它买来的厂房、机器和存货。</dd></div>
+          <div><dt><a href="#capital">雇佣劳动</a></dt><dd>按时间或件数，把干活的本事卖给别人。人是自由的，也得靠这个吃饭。</dd></div>
+          <div><dt><a href="#capital">积累</a></dt><dd>把赚来的钱再投进去，一圈比一圈大。</dd></div>
+          <div><dt><a href="#profit">剩余价值</a></dt><dd>马克思的说法：工人做出的价值里，超出自己工钱的那一截。</dd></div>
+          <div><dt><a href="#ledger">汇票</a></dt><dd>在一个地方付钱，到另一个地方凭纸取钱。</dd></div>
+          <div><dt><a href="#ledger">复式记账</a></dt><dd>每一笔都记两遍，一遍记去处，一遍记来路，两边总数必须相等。</dd></div>
+          <div><dt><a href="#company">股份</a></dt><dd>公司切成的小块。买一块，就按比例分好处、担风险。</dd></div>
+          <div><dt><a href="#company">有限责任</a></dt><dd>公司赔光了，股东最多赔掉投进去的那些。</dd></div>
+          <div><dt><a href="#enclosure">圈地</a></dt><dd>把大家共用的田地和草场围起来，变成归一家所有。</dd></div>
+          <div><dt><a href="#pins">分工</a></dt><dd>把一件活拆成许多小步，每人只做一步。</dd></div>
+          <div><dt><a href="#price">供给和需求</a></dt><dd>在每个价钱上，肯卖的有多少，想买又掏得出钱的有多少。</dd></div>
+          <div><dt><a href="#price">看不见的手</a></dt><dd>各人只顾自己，价格却把大家的打算对到了一起。</dd></div>
+          <div><dt><a href="#competition">创造性毁灭</a></dt><dd>熊彼特的说法：新东西长出来，老行当跟着倒下。</dd></div>
+          <div><dt><a href="#competition">垄断</a></dt><dd>一家说了算，别人挤不进来。</dd></div>
+          <div><dt><a href="#credit">部分准备金</a></dt><dd>银行只留一小部分存款备用，其余借出去。</dd></div>
+          <div><dt><a href="#credit">挤兑</a></dt><dd>大家怕银行没钱，抢在别人前面去取，结果它真的没钱了。</dd></div>
+          <div><dt><a href="#crisis">杠杆</a></dt><dd>用借来的钱放大自己的本钱，赚得快，赔得也快。</dd></div>
+          <div><dt><a href="#crisis">泡沫</a></dt><dd>因为相信还会涨而一直涨，直到没人相信。</dd></div>
+          <div><dt><a href="#concentration">基尼系数</a></dt><dd>衡量不平均的数字，0 是人人一样，1 是一人独占。</dd></div>
+          <div><dt><a href="#externality">外部性</a></dt><dd>好处或代价落到了买卖双方以外的人头上，价格里看不见。</dd></div>
+        </dl>
+      </section>
+      <section class="back" id="more">
+        <h2>再读点什么</h2>
+        <ol class="books">
+          <li><b>《国富论》</b><span>亚当·斯密，1776</span><p>从一间扣针作坊讲起，第一章就很好看。</p></li>
+          <li><b>《资本论（第一卷）》</b><span>卡尔·马克思，1867</span><p>讲工作日和机器的几章，像一份调查报告。</p></li>
+          <li><b>《新教伦理与资本主义精神》</b><span>马克斯·韦伯，1905</span><p>人为什么开始把赚钱当成正经事？</p></li>
+          <li><b>《资本主义、社会主义与民主》</b><span>约瑟夫·熊彼特，1942</span><p>“创造性毁灭”出自这里。</p></li>
+          <li><b>《大转型》</b><span>卡尔·波兰尼，1944</span><p>市场怎样从社会里挣脱出来，社会又怎样把它拉回去。</p></li>
+          <li><b>《十五至十八世纪的物质文明、经济和资本主义》</b><span>费尔南·布罗代尔，1979</span><p>从面包和房租，一直讲到交易所。</p></li>
+          <li><b>《大分流》</b><span>彭慕兰，2000</span><p>为什么是英格兰，没有轮到江南？</p></li>
+          <li><b>《21 世纪资本论》</b><span>托马斯·皮凯蒂，2013</span><p>三百年的财富账本。</p></li>
+        </ol>
+      </section>
+      <section class="back" id="sources">
+        <h2>出处和说明</h2>
+        <div class="notes">
+          <p>讲故事的银币是虚构的，画里的人和场面是示意。年份、数字和引文尽量核对过出处，列在下面；各国数据的年份和口径不完全一样，看个大概就好。</p>
+          <p>衬衫的成本、街上的灯具厂、工厂的账页、咖啡摊、银行和扔硬币，都是为了看清一个道理而简化的模型，不能拿去预测，更不能拿去投资。</p>
+        </div>
+        <h3>诞生</h3>
+        <ul class="src-list">
+          <li><a href="https://en.wikipedia.org/wiki/Black_Death_in_England">黑死病与劳工法令</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Medici_Bank">美第奇银行</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Double-entry_bookkeeping">复式记账</a></li>
+          <li><a href="https://www.worldhistory.org/article/2049/the-silver-of-the-conquistadors/">波托西银矿</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Atlantic_slave_trade">大西洋奴隶贸易</a></li>
+          <li><a href="https://www.slavevoyages.org/">奴隶航程数据库</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833">1833 年废奴法</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Dutch_East_India_Company">荷兰东印度公司</a></li>
+          <li><a href="https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange">买股份的女仆</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Limited_Liability_Act_1855">1855 年有限责任法</a></li>
+          <li><a href="https://webtest.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland">议会圈地（英国议会）</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Textile_manufacture_during_the_British_Industrial_Revolution">纺织工时</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Cromford_Mill">克罗姆福德纱厂</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Watt_steam_engine">瓦特蒸汽机</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Factory_Acts">工厂法</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Capitalism">“资本主义”一词的来历</a></li>
+        </ul>
+        <h3>原理</h3>
+        <ul class="src-list">
+          <li><a href="https://www.gutenberg.org/files/3300/3300-h/3300-h.htm">《国富论》原文</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Coffee_production_in_Brazil">巴西咖啡与 1975 年霜冻</a></li>
+        </ul>
+        <h3>机制</h3>
+        <ul class="src-list">
+          <li><a href="https://ourworldindata.org/grapher/hours-of-work-per-1000-lumen-hours">照明要花多少工时</a></li>
+          <li><a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">现代经济里的货币创造（英格兰银行）</a></li>
+          <li><a href="https://www.federalreservehistory.org/essays/stock-market-crash-of-1929">1929 年股灾（美联储历史）</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers">雷曼兄弟破产</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Yard-sale_model">庭院拍卖模型</a></li>
+          <li><a href="https://wir2026.wid.world/insight/executive-summary/">世界不平等报告 2026</a></li>
+          <li><a href="https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt">二氧化碳浓度（NOAA）</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Factories_Act_1847">1847 年十小时法</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/List_of_countries_by_tax_revenue">各国税收占比</a></li>
+        </ul>
+        <h3>对账</h3>
+        <ul class="src-list">
+          <li><a href="https://ourworldindata.org/grapher/life-expectancy">预期寿命</a></li>
+          <li><a href="https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run">人均产出</a></li>
+          <li><a href="https://ourworldindata.org/extreme-poverty-in-brief">赤贫</a></li>
+        </ul>
+      </section>
+  </main>
+  <footer class="foot">
+    <p>画面、配乐和实验都由代码现场生成，没有图片和音频素材。源代码放在 <a href="https://github.com/Acow337/birth-of-capitalism">GitHub</a> 上，按 MIT 许可使用。</p>
+  </footer>
+
+  <script src="js/core/util.js"></script>
+  <script src="js/core/ink.js"></script>
+  <script src="js/art/people.js"></script>
+  <script src="js/art/things.js"></script>
+  <script src="js/art/places.js"></script>
+  <script src="js/art/moving.js"></script>
+  <script src="js/art/machines.js"></script>
+  <script src="js/art/maps.js"></script>
+  <script src="js/scenes/_common.js"></script>
+  <script src="js/scenes/01-manor.js"></script>
+  <script src="js/scenes/02-plague.js"></script>
+  <script src="js/scenes/03-ledger.js"></script>
+  <script src="js/scenes/04-ocean.js"></script>
+  <script src="js/scenes/05-company.js"></script>
+  <script src="js/scenes/06-enclosure.js"></script>
+  <script src="js/scenes/07-steam.js"></script>
+  <script src="js/scenes/08-confluence.js"></script>
+  <script src="js/scenes/09-capital.js"></script>
+  <script src="js/scenes/10-pins.js"></script>
+  <script src="js/scenes/11-price.js"></script>
+  <script src="js/scenes/12-profit.js"></script>
+  <script src="js/scenes/13-competition.js"></script>
+  <script src="js/scenes/14-credit.js"></script>
+  <script src="js/scenes/15-crisis.js"></script>
+  <script src="js/scenes/16-concentration.js"></script>
+  <script src="js/scenes/17-externality.js"></script>
+  <script src="js/scenes/18-state.js"></script>
+  <script src="js/scenes/19-reckoning.js"></script>
+  <script src="js/core/player.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/labs/_kit.js"></script>
+  <script src="js/labs/risk.js"></script>
+  <script src="js/labs/compound.js"></script>
+  <script src="js/labs/price.js"></script>
+  <script src="js/labs/bank.js"></script>
+  <script src="js/labs/leverage.js"></script>
+  <script src="js/labs/coins.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/main.js"></script>
+  <script>if (!window.CAP || !CAP.player) document.getElementById('lost').hidden = false;</script>
+</body>
+</html>
